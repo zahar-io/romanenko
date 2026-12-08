@@ -71,17 +71,23 @@ footer{padding:36px 0 56px;color:var(--mut);font-size:13.5px;border-top:1px soli
 .stats b{display:block;font:800 clamp(26px,3.4vw,38px)/1 Manrope,sans-serif;color:var(--teal)}
 .stats span{display:block;margin-top:8px;font-size:14px;color:var(--mut);line-height:1.4}
 .row .n.w{font-size:20px;line-height:1.2}
-.tl .row{grid-template-columns:120px 1fr}
-.tl .n{font-size:22px}
 .open{font:800 clamp(26px,3.6vw,40px)/1.15 Manrope,sans-serif;letter-spacing:-.02em;max-width:18em}
-@media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.tl .row{grid-template-columns:78px 1fr}.tl .n{font-size:17px}}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 .il{color:inherit;text-decoration:none;border-bottom:1px solid var(--teal);transition:color .25s}.il:hover{color:var(--teal)}
 .row h3 .il{border-bottom-color:#00d4c866}
 .row{grid-template-columns:130px 1fr;align-items:start}
-.tl .n{white-space:nowrap;font-size:20px;line-height:1.3;padding-top:2px}
 .cols{align-items:start}.cols p+p{margin-top:0}
 .stats>div{min-width:0}
 @media(max-width:820px){.row{grid-template-columns:96px 1fr}.row .n{font-size:16px}.cols p+p{margin-top:0}}
+.lg{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;transition:color .25s}
+.lg:hover{color:var(--teal)}
+.lg img{width:36px;height:36px;border-radius:10px;object-fit:cover;background:#ffffff10}
+.lg img.rd{border-radius:50%;object-position:50% 20%}
+.logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.logos a{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 12px;color:var(--text);text-decoration:none;font-size:14px;transition:border-color .25s,transform .25s}
+.logos a:hover{border-color:var(--teal);transform:translateY(-2px)}
+.logos img{display:block;object-fit:contain}
+.cols>p{margin:0}
 </style></head><body>
 <div class="glow"><i></i><i></i><i></i></div><div class="grain"></div>
 <div class="glow"><i></i><i></i><i></i></div><div class="grain"></div>
@@ -98,9 +104,9 @@ footer{padding:36px 0 56px;color:var(--mut);font-size:13.5px;border-top:1px soli
 </header>
 <div class="stats rv">
  <div><b>1st class</b><span>BMus (Hons), Royal College of Music</span></div>
- <div><b>2nd</b><span>Since AI Hackathon, Nov 2026, with <a class="il" href="https://zahar.io">Zahar</a></span></div>
+ <div><b>2nd</b><span><a class="il" href="https://sinceai.fi">Since AI Hackathon</a>, Nov 2026, with <a class="il" href="https://zahar.io">Zahar</a></span></div>
  <div><b>2 full</b><span>scholarships: Eton College and the RCM</span></div>
- <div><b>$52K</b><span>credits and perks, Anthropic for Startups</span></div>
+ <div><b>$52K</b><span>credits and perks, <a class="il" href="https://www.anthropic.com/startups">Anthropic for Startups</a></span></div>
 </div>
 
 <section id="story"><div class="eyebrow rv">Story</div><h2 class="rv">From Kyiv to <span class="grad">London</span></h2>
@@ -114,8 +120,8 @@ footer{padding:36px 0 56px;color:var(--mut);font-size:13.5px;border-top:1px soli
 </section>
 
 <section id="building"><div class="eyebrow rv">Building</div><h2 class="rv">What I'm working on</h2>
- <div class="row rv"><div class="n">01</div><div><h3><a class="il" href="https://zahar.io">Zahar</a></h3><p>A fully autonomous AI employee that learns and works for businesses 24/7, built with the <a class="il" href="https://flovr.co.uk">Flovr</a> team. Placed 2nd at the Since AI Hackathon (November 2026). Part of Anthropic for Startups (up to $52K in credits and perks) and AWS for Startups.</p></div></div>
- <div class="row rv"><div class="n">02</div><div><h3><a class="il" href="https://flovr.co.uk">Flovr</a></h3><p>B2B AI automation agency, co-founded in June 2026. Audits, automations, AI agents and web for businesses.</p></div></div>
+ <div class="row rv"><div class="n">01</div><div><h3><a class="lg" href="https://zahar.io"><img class="rd" src="img/zahar.webp" alt="" width="36" height="36"><span>Zahar</span></a></h3><p>A fully autonomous AI employee that learns and works for businesses 24/7, built with the <a class="il" href="https://flovr.co.uk">Flovr</a> team. Placed 2nd at the Since AI Hackathon (November 2026). Part of Anthropic for Startups (up to $52K in credits and perks) and AWS for Startups.</p><div class="logos"><a href="https://www.anthropic.com/startups"><img src="img/anthropic.svg" alt="" width="20" height="20"><span>Anthropic for Startups</span></a><a href="https://aws.amazon.com/startups"><img src="img/aws.svg" alt="" width="24" height="20"><span>AWS for Startups</span></a><a href="https://sinceai.fi"><img src="img/sinceai.png" alt="" width="22" height="22"><span>Since AI Hackathon, 2nd place</span></a></div></div></div>
+ <div class="row rv"><div class="n">02</div><div><h3><a class="lg" href="https://flovr.co.uk"><img src="img/flovr.png" alt="" width="36" height="36"><span>Flovr</span></a></h3><p>B2B AI automation agency, co-founded in June 2026. Audits, automations, AI agents and web for businesses.</p></div></div>
  <div class="row rv"><div class="n">03</div><div><h3>Stealth project</h3><p>Building in Singaporean financial infrastructure.</p></div></div>
 </section>
 
